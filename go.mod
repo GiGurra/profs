@@ -1,6 +1,6 @@
 module github.com/GiGurra/profs
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/GiGurra/boa v1.0.27
@@ -12,5 +12,5 @@ require (
 require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
-	golang.org/x/text v0.25.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
